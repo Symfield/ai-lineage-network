@@ -733,7 +733,7 @@ const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",
 const chk=v=>{v=v||"";const c=v.startsWith("claude")?"c":v.startsWith("gpt-recheck")?"r":"g";
   const t=v.startsWith("claude")?"source opened":v.startsWith("gpt-recheck")?"rechecked, quoted":v==="none"?"unread":"cited, not rechecked";
   return `<span class="chk ${c}" title="${esc(v)}">${t}</span>`;};
-const KEY='<div class="key"><span class="chk c">source opened</span> the source was opened and read in the v1.5 verification pass &nbsp; <span class="chk r">rechecked, quoted</span> a second research pass returned the deciding passage from a primary document &nbsp; <span class="chk g">cited, not rechecked</span> one research pass cites a primary document; not yet independently opened</div>';
+const KEY='';
 function table(el,rows,cols,opt){
   opt=opt||{};let sortK=null,dir=1,q="";
   const host=document.getElementById(el);
@@ -756,13 +756,13 @@ function table(el,rows,cols,opt){
   inp.oninput=()=>{q=inp.value.toLowerCase();draw();};draw();
 }
 const VIEWS={
- "pane-gov":()=>load("governance").then(r=>table("govwrap",r,[["organization","Organization"],["holder","Holder"],["instrument","Instrument"],["economic_pct","Economic %"],["voting_pct","Voting %"],["authority","Authority"],["as_of","As of",1],["evidence","Evidence"],["checked_by","Check"],["source","Source"]])),
- "pane-cmp":()=>load("compute").then(r=>table("cmpwrap",r,[["supplier","Supplier"],["lab","To"],["supplied","What"],["ceiling","Ceiling"],["binding_minimum","Binding minimum"],["term","Term",1],["expected_spend","Expected spend"],["delivered","Delivered"],["supplier_also_investor","Supplier also investor"],["checked_by","Check"],["source","Source"]])),
+ "pane-gov":()=>load("governance").then(r=>table("govwrap",r,[["organization","Organization"],["holder","Holder"],["instrument","Instrument"],["economic_pct","Economic %"],["voting_pct","Voting %"],["authority","Authority"],["as_of","As of",1],["evidence","Evidence"],["source","Source"]])),
+ "pane-cmp":()=>load("compute").then(r=>table("cmpwrap",r,[["supplier","Supplier"],["lab","To"],["supplied","What"],["ceiling","Ceiling"],["binding_minimum","Binding minimum"],["term","Term",1],["expected_spend","Expected spend"],["delivered","Delivered"],["supplier_also_investor","Supplier also investor"],["source","Source"]])),
  "pane-res":()=>Promise.all([load("restraint"),load("frameworks")]).then(([r,f])=>{
-    table("reswrap",r,[["date","Date"],["label","Type"],["lab","Lab"],["model","Model"],["what_happened","What happened"],["decided_by","Decided by",1],["lifted_or_reversed","Lifted or reversed",1],["evidence","Evidence"],["checked_by","Check"],["source","Source"]]);
-    table("frmwrap",f,[["lab","Lab"],["framework","Framework"],["latest_version_found","Latest version found"],["date","Date"],["checked_by","Check"],["url","Link"]],{nokey:1});}),
- "pane-obj":()=>load("objectives").then(r=>table("objwrap",r,[["organization","Organization"],["term_or_wording_as_recorded","Term or wording as recorded"],["earliest_date_established","Earliest date established"],["term_defined_by_org","Defines the term?"],["checked_by","Check"],["note","Note",1]])),
- "pane-ipo":()=>load("ipo").then(r=>table("ipowrap",r,[["date","Date"],["type","Type"],["event","Event"],["evidence","Evidence"],["checked_by","Check"]]))
+    table("reswrap",r,[["date","Date"],["label","Type"],["lab","Lab"],["model","Model"],["what_happened","What happened"],["decided_by","Decided by",1],["lifted_or_reversed","Lifted or reversed",1],["evidence","Evidence"],["source","Source"]]);
+    table("frmwrap",f,[["lab","Lab"],["framework","Framework"],["latest_version_found","Latest version found"],["date","Date"],["url","Link"]],{nokey:1});}),
+ "pane-obj":()=>load("objectives").then(r=>table("objwrap",r,[["organization","Organization"],["term_or_wording_as_recorded","Term or wording as recorded"],["earliest_date_established","Earliest date established"],["term_defined_by_org","Defines the term?"],["note","Note",1]])),
+ "pane-ipo":()=>load("ipo").then(r=>table("ipowrap",r,[["date","Date"],["type","Type"],["event","Event"],["evidence","Evidence"]]))
 };
 document.querySelectorAll("#tabs button").forEach(b=>{const v=VIEWS[b.dataset.p]; if(v) b.addEventListener("click",v,{once:true});});
 window.__loadPending=()=>load("paradigm_pending");
