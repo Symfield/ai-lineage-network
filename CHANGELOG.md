@@ -144,3 +144,17 @@ Everything else GPT proposed is held in the staging ledger, not in the dataset.
 - Not added: 16 moves that are flagged by a tracking account only (Morris, Blomfield, Rae, Li, Rosu, Okhonko, McCoy, Cerón Uribe, Korevec, Buchatskaya, Henderson, Beutel, Goh, Biewald, Binder, Okwodu). They wait for the person's own confirmation.
 - Page: Check columns and the check legend removed from the tables. The checked_by column remains in the CSV files.
 - Totals: 109 nodes / 236 edges / 109 sources / 39 uncertainty rows / 27 events.
+
+## v1.5.2 (2026-11-28): personnel moves and role changes, July to November 2026
+Source: a GPT research pass over 1 July to 28 November 2026. Rows were admitted only where Claude opened the source or read the person's or company's statement as reported by named outlets.
+- 24 new nodes (G_N110-G_N133): Discovery Loop (lab), Mercor (company) and 22 people.
+- 39 new edges (G_E237-G_E275). Two edited: G_E033 (Hassabis day-to-day leadership of Google DeepMind ends 2026-08) and G_E233 (Anthropic to OpenAI count 2 to 3, Austin Lau added).
+- 19 new sources (S111-S129). Nine are company or founder pages opened directly (Discovery Loop, Google, Anthropic x3, OpenAI x2, Disney, plus TechCrunch on Weng). The rest are the person's or company's statement as reported; the notes column says which.
+- governance.csv: 3 rows added (Long-Term Benefit Trust trustees as of 2026-10-21; Cuéllar from trustee to Chief Global Affairs Officer; Google DeepMind leadership change of 2026-08-05).
+- Evidence below confirmed: Tulloch to Anthropic, Madry's and Wei's earlier OpenAI tenures, Ghemawat, Le and Vinyals leaving Google, and the Alphabet to Discovery Loop migration are "strongly supported". Luke Metz to Meta is "reported" (one source) and draws dashed.
+- Exits with no destination are drawn as a closed edge and nothing after it: Jiahui Yu, Xi Yin, Jasmine Wang, Mikita Balesni, Tomek Korbak, Anthony Morris.
+- The three OpenAI dismissals of October 2026 are recorded with both the company's stated reason and the researchers' dispute of it.
+- Held, not added: Johannes Heidecke, Joshua Achiam, Miles Wang, Brad Lightcap, Denise Dresser, Dali Rajic, Mia Glaese, Saachi Jain (single-outlet or memo-based reports, not checked); Lin Wei, Wu Tian, Liu Jing, Pang Tianyu, Bo Liefeng, Xiao Xuefeng, Zhang Chi, Feng Jiashi, Lin Junyang, Yu Bowen, Yao Shunyu (one Chinese-language article, dates not bounded); Tom Blomfield's reported exit; the 16 tracking-account flags, all still unconfirmed on recheck.
+- Leaders check: no change found for the other leaders on the chart; several Chinese founder titles rest on secondary records only.
+- Page: opens with people switched on.
+- Totals: 133 nodes / 275 edges / 128 sources / 39 uncertainty rows / 27 events.

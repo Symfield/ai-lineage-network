@@ -1,6 +1,6 @@
 # Frontier AI Lineage Network — v1.5
 
-Interactive network and tables. Data as of 2026-11-28: 109 nodes, 236 edges, 109 sources, 39 uncertainty rows. See CHANGELOG.md for what changed and how each change was checked.
+Interactive network and tables. Data as of 2026-11-28: 133 nodes, 275 edges, 128 sources, 39 uncertainty rows. See CHANGELOG.md for what changed and how each change was checked.
 
 ## What's in here
 
