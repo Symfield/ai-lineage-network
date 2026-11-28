@@ -1,0 +1,13 @@
+family,flagship_scored_2026_09_14,flagship_now,released,documented_change_in_architecture_column,checked_by,source_url
+Gemini,Gemini 3.1 Pro,Gemini 4 Carbon,2026-11-10 (API),"none documented; card refers to Argon (transformer, sparse MoE)",claude (date) / gpt (architecture),https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/
+ChatGPT / GPT,GPT-5.x,GPT-6.2 Astra,2026-11-17,architecture not disclosed,claude,https://openai.com/index/introducing-gpt-6-2-astra-sol
+Claude,Claude Fable 5,Claude Fable 5.2,2026-11-09,architecture not disclosed,claude,https://www.anthropic.com/claude-fable-and-mythos-5-2
+Llama,Llama 4 family,Llama 4 Maverick (no new generation found),2025-04,none,gpt,https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E
+Copilot / MAI,MAI-1.x,MAI Code 2 (provisional),2026-11-17,"decoder-only transformer, sparse MoE, per model card",gpt,https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf
+Grok,Grok 4.x,Grok 4.7,2026-09-21,architecture not disclosed,gpt,https://docs.x.ai/developers/release-notes
+ERNIE,ERNIE 4.5/5,"ERNIE 5.5 Flash Preview (provisional, still training)",2026-11-12,mixing layers not extracted,gpt,https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview
+DeepSeek,V4.1-Flash,V4.1-Flash-1017,2026-10-17,no further change stated,gpt,https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017
+Kimi,Kimi K3,Kimi K3.1 Pro,2026-10,YES: 24 Gated MLA layers replaced by Gated DeepSeek Sparse Attention; 69 KDA layers kept,claude,https://huggingface.co/moonshotai/Kimi-K3.1-Pro
+Qwen,Qwen 3.5,Qwen4-Max,2026-11-16,YES per Alibaba Cloud posts: 3 Gated DeltaNet layers per Qwen Sparse Attention layer; Qwen team page unreadable,gpt-recheck,https://www.alibabacloud.com/blog/qwen4-max-explained-what-alibaba-clouds-new-flagship-model-can-do_603825
+GLM,GLM-5.x (GLM-5.3),GLM-5.4,2026-11-23,UNREADABLE: reported loop transformer; no primary document opened by anyone,none,https://z.ai/blog/glm-5.4
+MiniMax,MiniMax M3,MiniMax M3.1 Flash,2026-10-19,YES: first three full-attention layers replaced; sparse attention throughout,claude,https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash

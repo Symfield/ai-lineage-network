@@ -1,25 +1,22 @@
-# Frontier AI Lineage Network — Graph-Ready v1.1
+# Frontier AI Lineage Network — v1.5
 
-Interactive network visualization + corrected/merged dataset (August 2026).
+Interactive network and tables. Data as of 2026-11-27: 102 nodes, 220 edges, 102 sources, 39 uncertainty rows. See CHANGELOG.md for what changed and how each change was checked.
 
 ## What's in here
 
 ```
-index.html            interactive dashboard: Network / Timeline / Heatmap / Rankings /
-                      Concentration tabs (D3, one file, loads the CSVs beside it (or in data/),
-                      embedded offline fallback)
-nodes.csv        66 nodes  (v1 corrected + 36 new from the Aug 2026 research pass)
-edges.csv        117 edges (v1 corrected + 79 new)
-sources.csv      53 sources (S001–S014 original + S015–S054 research pass)
-uncertainty.csv  20 logged claims (U001–U010 original + U011–U020 new)
-events.csv       v1 event timeline (unchanged)
-CHANGELOG.md          every v1 → v1.1 change, itemized
+index.html             dashboard: Network / Timeline / Heatmap / Rankings / Concentration / Paradigm /
+                       Control / Compute / Restraint / Stated goals / Anthropic IPO
+nodes.csv  edges.csv  sources.csv  uncertainty.csv  events.csv  paradigm.csv      lineage dataset
+paradigm_pending.csv   flagships released since the 2026-09-14 scoring (not re-scored)
+governance.csv  compute.csv  restraint.csv  frameworks.csv  objectives.csv  ipo.csv   v1.5 channel tables
+CHANGELOG.md
 ```
 
 ## Publish it (GitHub → Ghost), five steps
 
 1. Create a new GitHub repository (public), e.g. `ai-lineage-network`.
-2. Upload **everything in this folder** — all eight files can sit flat at the repo root.
+2. Upload **everything in this folder** — all sixteen files sit flat at the repo root.
    (GitHub web UI: "Add file → Upload files" → "choose your files" → select all → Commit.)
 3. Repo **Settings → Pages → Source: Deploy from a branch → main / (root) → Save**.
    After a minute your page is live at `https://YOURUSER.github.io/ai-lineage-network/`.

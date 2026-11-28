@@ -16,13 +16,13 @@ S015,Geoffrey Hinton quits Google to warn on AI,CNN Business / NYT,2023-05-01,ht
 S016,Google Scoops Up DNNresearch,TechCrunch,2013-03-12,https://techcrunch.com/2013/03/12/google-scoops-up-neural-networks-startup-dnnresearch,specialist press,secondary,Terms undisclosed,research:S02
 S017,Google buys U of T startup DNNresearch,CBC News,2013-03,https://www.cbc.ca/news/science/google-buys-university-of-toronto-startup-1.1373641,major news,secondary,,research:S03
 S018,Character.AI CEO Noam Shazeer returns to Google,TechCrunch,2024-08-02,https://techcrunch.com/2024/08/02/character-ai-ceo-noam-shazeer-returns-to-google,specialist press,secondary,$2.7B license deal,research:S04
-S019,Shazeer exits Google for OpenAI,Calcalist / Outlook Business,2026-06,https://www.calcalistech.com/ctechnews/article/sy06wllflg,specialist press,secondary,June 2026 move; DOJ review of 2024 deal,research:S05
+S019,Noam Shazeer first-person announcement of joining OpenAI (archived X post),Noam Shazeer (Internet Archive capture 2026-10-13),2026-06-18,https://web.archive.org/web/20261013052040/https://x.com/NoamShazeer/status/2067400851438932297,specialist press,primary,v1.5: replaces a link that opened an unrelated 2025 article. Recovered by GPT recheck; not opened by Claude.,research:S05
 S020,Ex-Google engineers rejoin via Character.AI partnership,CNBC,2024-08-02,https://www.cnbc.com/2024/08/02/ex-google-engineers-from-characterai-re-join-company-with-ai-partnership-.html,major news,secondary,~30 researchers,research:S06
 S021,John Schulman (career timeline),Wikipedia,2025,https://en.wikipedia.org/wiki/John_Schulman,reference,secondary,Cross-check primary bios,research:S07
-S022,Schulman leaves Anthropic for Thinking Machines,WinBuzzer / nextomoro,2025-02,https://winbuzzer.com/2025/02/07,specialist press,secondary,~6-month Anthropic tenure,research:S08
+S022,Schulman leaves Anthropic for Thinking Machines,WinBuzzer / nextomoro,2025-02,https://winbuzzer.com/2025/02/07/openai-co-founder-john-schulman-leaves-anthropic-for-mira-muratis-thinking-machines-lab-xcxwbn/,specialist press,secondary,~6-month Anthropic tenure,research:S08
 S023,Microsoft pays Inflection ~$650M,DeepLearning.AI (Bloomberg),2024-03,https://www.deeplearning.ai/the-batch/microsoft-pays-inflection-ai-650-million-hires-most-of-its-staff,specialist press,secondary,$620M license + ~$30M waiver,research:S09
 S024,Microsoft hires Inflection founders,TechCrunch,2024-03-19,https://techcrunch.com/2024/03/19/microsoft-hires-inflection-founders-to-run-new-consumer-ai-division,specialist press,secondary,~70 staff; FTC probe,research:S10
-S025,Mustafa Suleyman joins Microsoft,Microsoft Official Blog,2024-03-19,https://blogs.microsoft.com/blog/2024/03/19,company,primary,Official announcement,research:S11
+S025,Mustafa Suleyman joins Microsoft,Microsoft Official Blog,2024-03-19,https://blogs.microsoft.com/blog/2024/03/19/mustafa-suleyman-deepmind-and-inflection-co-founder-joins-microsoft-to-lead-copilot/,company,primary,Official announcement,research:S11
 S026,Kai-Fu Lee (career),Wikipedia,2025,https://en.wikipedia.org/wiki/Kai-Fu_Lee,reference,secondary,MSRA / Google China / Sinovation,research:S12
 S027,01.AI About Us,01.AI,2025,https://www.01.ai/about.html,company,primary,Founding,research:S13
 S028,Meta invests $14.3B in Scale AI,CNBC,2025-06-12,https://www.cnbc.com/2025/06/12/scale-ai-founder-wang-announces-exit-for-meta-part-of-14-billion-deal.html,major news,secondary,49% non-voting; closed 2025-06-13,research:S14
@@ -71,3 +71,33 @@ S070,AMD-Cerebras disaggregated inference partnership (Helios prefill + WSE deco
 S071,"Tencent Hy4 preview: 770B/49B MoE, Apache 2.0 open weights, Gated DeepSeek Sparse Attention + IndexCache",Tencent Hy (Hunyuan) / HF + technical coverage,2026-08-28,,company announcement,primary,Preview-first cadence; DSA lineage documented,
 S072,"Current Chinese flagship architecture survey (Qwen3.5 hybrid GDN, GLM-5 MLA+DSA, K2.5, M2.5)",Hugging Face community survey + vLLM documentation,2026-08,,specialist press,secondary,Used for 2026-08-11 paradigm coding; corroborates model cards,
 S073,Open-weight and closed-model cards used in paradigm coding pass,"various (Meta, Alibaba, DeepSeek, Zhipu, OpenAI, Anthropic, Google, xAI)",2025-2026,,model documentation,primary,"Dual-pass coding basis, per frozen spec section 4",
+S074,"Anthropic, PBC Form 424B4 (final prospectus)",SEC EDGAR,2026-11-19,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,filing,primary,,
+S075,Anthropic announces closing of initial public offering and concurrent private placement,Anthropic,2026-11-20,https://www.anthropic.com/news/ipo-close,company,primary,,
+S076,Anthropic prices initial public offering,Anthropic,2026-11-18,https://www.anthropic.com/news/anthropic-prices-initial-public-offering,company,primary,,
+S077,"Space Exploration Technologies Corp. Form 10-Q, quarter ended 2026-09-30",SEC EDGAR,2026-10,https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm,filing,primary,,
+S078,SpaceX Free Writing Prospectus: Cloud Service Agreement with Google LLC,SEC EDGAR,2026-06,https://www.sec.gov/Archives/edgar/data/1181412/000162828026041150/spacexagreementfwp.htm,filing,primary,,
+S079,"Microsoft Form 10-Q, quarter ended 2026-09-30, Note 1",SEC EDGAR,2026-10,https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm,filing,primary,,
+S080,Our Structure,OpenAI,2025-10-28,https://openai.com/our-structure/,company,primary,,
+S081,Scaling AI for everyone,OpenAI,2026-02-27,https://openai.com/index/scaling-ai-for-everyone/,company,primary,,
+S082,"Amazon.com, Inc. Form 10-Q, quarter ended 2026-09-30, p. 12",SEC EDGAR,2026-10,https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm,filing,primary,Quoted by GPT recheck; not opened by Claude.,
+S083,Execution of Follow-on Investment (Third Tranche) in OpenAI,SoftBank Group,2026-10-01,https://group.softbank/en/news/press/20261001,company,primary,,
+S084,Cerebras–OpenAI Master Relationship Agreement (S-1 Exhibit 10.11),SEC EDGAR,2025-12-24,https://www.sec.gov/Archives/edgar/data/2021728/000162828026025762/exhibit1011-sx1.htm,filing,primary,,
+S085,"Cerebras Systems Inc. Form 10-Q, filed 2026-11-12, p. 16",SEC EDGAR,2026-11-12,https://www.sec.gov/Archives/edgar/data/2021728/000162828026073494/cbrs-20260930.htm,filing,primary,Quoted by GPT recheck; not opened by Claude.,
+S086,"Barret Zoph, the Thinking Machines co-founder who defected to OpenAI, is now at Google",TechCrunch,2026-08-27,https://techcrunch.com/2026/08/27/barret-zoph-the-thinking-machines-co-founder-who-defected-to-openai-is-now-at-google/,news,secondary,Quotes a Google spokesperson statement given to WSJ.,
+S087,Jan Leike personal site and publications page,Jan Leike,undated; accessed 2026-11-27,https://jan.leike.name/,personal,primary,,
+S088,SSI Updates,Safe Superintelligence Inc.,2025-07-03; 2026-07-26,https://ssi.inc/updates,company,primary,,
+S089,Thinking Machines Lab news index,Thinking Machines Lab,accessed 2026-11-27,https://thinkingmachines.ai/news/,company,primary,,
+S090,Hy4 model card,Tencent,undated; accessed 2026-11-27,https://huggingface.co/tencent/Hy4,model card,primary,,
+S091,IndexCache: Accelerating Sparse Attention via Cross-Layer Index Reuse,arXiv (Z.ai / Tsinghua authors),2026-03-12,https://arxiv.org/abs/2603.12201,paper,primary,Affiliations read by GPT recheck; not opened by Claude.,
+S092,GLM-5: from Vibe Coding to Agentic Engineering,arXiv (GLM-5 Team),2026-02-17,https://arxiv.org/abs/2602.15763,paper,primary,,
+S093,Kimi-K3.1-Pro model card,Moonshot AI,2026-10,https://huggingface.co/moonshotai/Kimi-K3.1-Pro,model card,primary,,
+S094,MiniMax-M3.1-Flash model card,MiniMax,2026-10,https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash,model card,primary,,
+S095,An Update on Character.ai; Chapter 11 Update and Transaction Notice,Character.AI,2026-10-12; 2026-11-05,https://blog.character.ai/,company,primary,,
+S096,Statement on the US government directive (Fable 5 and Mythos 5),Anthropic,2026-06-12,https://www.anthropic.com/news/fable-mythos-access,company,primary,,
+S097,AMI Labs founding team page,AMI Labs,undated; accessed 2026-11-27,https://amilabs.xyz/,company,primary,Read by GPT recheck; not opened by Claude.,
+S098,D.C. Circuit upholds supply chain risk designation of Anthropic (press and law-firm reports of the 2026-09-25 opinion),ABC News; Bloomberg Law; Holland & Knight,2026-09-25,https://www.hklaw.com/en/insights/publications/2026/09/dc-circuit-upholds-exclusion-of-anthropic-from-dow-supply-chain,news,secondary,,
+S099,Judge temporarily blocks Trump administration's Anthropic ban,NPR,2026-03-26,https://www.npr.org/2026/03/26/nx-s1-5762971/judge-temporarily-blocks-anthropic-ban,news,secondary,,
+S100,Introducing Claude Fable 5.2 and Claude Mythos 5.2,Anthropic,2026-11-09,https://www.anthropic.com/claude-fable-and-mythos-5-2,company,primary,,
+S101,Introducing GPT-6.2 Astra and Sol,OpenAI,2026-11-17,https://openai.com/index/introducing-gpt-6-2-astra-sol,company,primary,,
+S102,Path to Astra,OpenAI,2026-09-01,https://openai.com/index/path-to-astra/,company,primary,,
+S103,Gemini 4 Carbon now available,Google,2026-11-10,https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/,company,primary,,

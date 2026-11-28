@@ -73,3 +73,66 @@ No dangling edge references; all derived edges carry primitives; 66 nodes / 117 
 - New node: Cerebras (G_N094). New edges: Cerebras->OpenAI COMPUTE (reported, U028); DeepSeek->Tencent and DeepSeek->Zhipu RESEARCH_INFLUENCE (DSA method inheritance in Hy4 and GLM-5).
 - Verified but deliberately NOT edges: AMD-Cerebras disaggregated offering (announced/2H2026, U027 watchlist); Tencent Hy4 Apache-2.0 770B release; GLM-5.3; Qwen3.8-27B (family releases, U029).
 - Sources S067-S073 (paradigm P-refs converted to S-refs); uncertainty U026-U029. 94 nodes / 197 edges.
+
+## v1.5 (2026-11-27) - verified November update, new channels, new layout
+Research was run as eleven batch prompts plus a 24-item recheck through GPT, then checked by Claude against the sources.
+Admission rule for nodes.csv and edges.csv: a change went in only if Claude opened the source (v15_check = claude) or a
+second pass returned the deciding passage from a primary document (gpt-recheck). Three date-only edits rest on one pass (gpt).
+Everything else GPT proposed is held in the staging ledger, not in the dataset.
+
+### Dataset
+- Column repair: 31 v1 edge rows had source refs sitting in original_edge_id and the original ID in notes; realigned.
+- Sources: S019 replaced (link/title mismatch), S022 and S025 stub URLs completed.
+- 8 new nodes (G_N095-G_N102): SpaceX, AMD, Broadcom, Micron, TSMC Partners, Nscale, Lambda, AMI Labs.
+- Node updates: xAI (parent SpaceX, legal names), Character.AI (Chapter 11), Anthropic (listed).
+- G_E074 updated (gpt-recheck): start_date, add_desc, add_src
+- G_E075 updated (claude): add_desc, add_src
+- G_E101 updated (claude): end_date, add_desc, add_src
+- G_E013 updated (claude): add_desc, add_src
+- G_E023 updated (claude): weight_type, weight_value, unweighted, add_desc, add_src
+- G_E111 updated (claude): end_date, weight_type, weight_value, unweighted, add_desc, add_src
+- G_E108 updated (claude): add_desc, add_src
+- G_E195 updated (claude): start_date, date_precision, evidence_level, add_desc, add_src
+- G_E105 updated (claude): add_desc, add_src
+- G_E107 updated (claude): add_desc, add_src
+- G_E106 updated (claude): add_desc, add_src
+- G_E197 updated (gpt-recheck): start_date, date_precision, evidence_level, add_desc, add_src
+- G_E196 updated (claude): evidence_level, add_desc, add_src
+- G_E011 updated (claude): weight_value, add_desc, add_src
+- G_E150 updated (gpt): start_date, date_precision, add_desc
+- G_E151 updated (gpt): start_date, date_precision, add_desc
+- G_E193 updated (gpt): start_date, date_precision, add_desc
+- 23 new edges (G_E198-G_E220).
+- Uncertainty: U003, U006 resolved; U009, U028 partly; U017, U022 updated; U030-U039 added.
+- Events: EV018-EV027 added.
+- New column on edges.csv: v15_check (claude / gpt-recheck / gpt / blank = not touched in v1.5).
+- Totals: 102 nodes / 220 edges / 102 sources / 39 uncertainty rows / 27 events.
+
+### Vocabulary decisions made by default (review before freeze)
+- No relationship types were added or reclassified in edges.csv. GPT proposed RESEARCH_UNIT_OF for research divisions and
+  LICENSE_AND_HIRE for Inflection and Character.AI; both are left as they were.
+- One investment edge per investor-lab pair is kept; dated tranches go in the description. New pairs get new edges.
+- xAI keeps its canonical name; later legal names are alternates. SpaceX is added as its parent.
+- SpaceX.AI LLC's compute contract with Anthropic is drawn from the xAI node; Google LLC's from the Alphabet node.
+
+### Paradigm
+- NOT re-scored. paradigm.csv is unchanged from v1.4. paradigm_pending.csv lists the current flagship per family and any
+  documented change in the architecture column. Kimi K3.1 Pro and MiniMax M3.1 Flash have such changes (model cards read by Claude);
+  Qwen4-Max has one per Alibaba Cloud posts; GLM-5.4's source could not be read by anyone.
+
+### New channel tables (each row carries evidence and checked_by)
+- governance.csv (control: votes, appointment rights, economic interest), compute.csv (ceiling / binding minimum / expected / delivered),
+  restraint.csv and frameworks.csv (release restraint events, published frameworks), objectives.csv (stated goals), ipo.csv (Anthropic IPO chronology).
+- These tables include rows cited by one research pass only, labeled as such. They are not part of the lineage graph.
+
+### Page
+- Map is full width on top; channel and entity switches sit in a bar under it; the selected-node card floats over the map.
+- Opens on labs, companies and parents, funders and compute providers. People, universities, models, corpora and benchmarks are off until switched on.
+- New tabs: Control, Compute, Restraint, Stated goals, Anthropic IPO. Paradigm tab shows the pending list above the 2026-09-14 status.
+- Edge widths now read numeric weights only; arrowheads no longer scale with line width.
+
+### Not done
+- GPT's first-run changes that were not rechecked (about 60 field changes, 35 edges) remain in v1_5-staging-ledger.csv.
+- Section 8 of the IPO research report (tests of an earlier research packet) is not published.
+- The interpretive commentary ("Architecture of Authority") is not in the dataset or the page.
+

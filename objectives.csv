@@ -1,0 +1,20 @@
+organization,term_or_wording_as_recorded,earliest_date_established,term_defined_by_org,checked_by,note
+OpenAI,Artificial general intelligence benefiting humanity,2018 charter; first use not established,yes (Charter),gpt,Earlier wording 2015-12-11: digital intelligence
+Anthropic,"Advanced AI for long-term human benefit; ""powerful AI"" as technical term",public benefit wording verified 2026-11-19,"yes for ""powerful AI"" (2025-03-06)",gpt,2021-05-28 wording: reliable general AI systems
+Google DeepMind,AGI named as an ultimate objective; responsible AI benefiting humanity,page observed 2026-11-27,no definition recovered,gpt,
+Safe Superintelligence,Safe superintelligence,"founding statement, undated",descriptive only,gpt,Term is in the company name
+Meta Superintelligence Labs,Personal superintelligence,2026-04-08,descriptive only,gpt,Unit formed 2025-06
+Meta Platforms,Personal superintelligence as AI vision,2025-07-30,descriptive only,gpt,Corporate mission separate
+Microsoft AI,Humanist Superintelligence,2025-11,yes (Code of Conduct),gpt,
+SpaceX / xAI,Truth-seeking super intelligence; reporting segment renamed from AI to Super Intelligence (SI),by 2026-09-30 filing,descriptive only,claude,Segment rename read in SpaceX 10-Q
+Thinking Machines Lab,AI extending human will and judgment,2026-07-15,not found,gpt,
+DeepSeek,AGI exploration,page observed 2026-11-27,no definition recovered,gpt,
+Zhipu AI,AGI and general-purpose large models,2025-12-30 prospectus,yes (prospectus glossary),gpt,
+Moonshot AI,Converting energy into intelligence; AGI,page observed 2026-11-27,no definition recovered,gpt,
+MiniMax,Advanced foundation models and AI-native products,2025-12-31 prospectus,not found,gpt,
+Mistral AI,Frontier AI open to all,page observed 2026-11-27,not found,gpt,
+ByteDance Seed,Frontier intelligence serving humanity,page observed 2026-11-27,not found,gpt,
+01.AI,Enterprise and sovereign AI transformation,page observed 2026-11-27,not found,gpt,
+Character.AI,AI-driven entertainment and storytelling,page observed 2026-11-27,not found,gpt,
+Inflection AI,Public benefit mission: well-being and productivity,page observed 2026-11-27,not found,gpt,
+"Baichuan AI, StepFun, Tongyi Lab, Tencent",not recovered,n/a,n/a,gpt,Pages returned no readable content

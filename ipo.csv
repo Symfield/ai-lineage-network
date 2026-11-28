@@ -1,0 +1,32 @@
+date,type,event,evidence,checked_by
+2026-01-22,Model governance,Anthropic publishes an expanded constitution for Claude,confirmed,gpt
+2026-02-12,Financing,"$30B Series G at $380B post-money (GIC, Coatue and others)",confirmed,gpt
+2026-02-13,Board,Christopher Liddell appointed director,confirmed,gpt
+2026-02-24,Safety policy,Responsible Scaling Policy v3.0 takes effect,confirmed,gpt
+2026-02-27,Government action,President and Secretary of War announce on social media that federal agencies and the military supply chain will stop using Anthropic,confirmed,gpt-recheck
+2026-03-03,Government action,Formal written supply chain risk determination by the Secretary of War,confirmed,claude
+2026-03-26,Court,N.D. Cal. preliminary injunction against the designation and the federal-use ban,confirmed,claude
+2026-04-07,Restricted release,Project Glasswing: Mythos Preview released to cybersecurity partners only,confirmed,gpt
+2026-04-20,Compute,Amazon agreement for up to 5GW of additional capacity,confirmed,gpt
+2026-05-06,Compute,Agreement to use SpaceX computing infrastructure announced,confirmed,gpt
+2026-05-28,Financing,$65B Series H at $965B post-money; prospectus shows $65.2B across Series H-1 and nonvoting H-2,confirmed,gpt-recheck
+2026-06-01,IPO,Draft Form S-1 submitted confidentially,confirmed,gpt
+2026-06-09,Model release,Claude Fable 5 released generally; Mythos 5 restricted,confirmed,gpt
+2026-06-12,Government action,Export restriction on Fable 5 and Mythos 5 for foreign nationals; Anthropic disables both models for all customers,confirmed,claude
+2026-06-13,Reporting,Reuters reports Amazon raised concerns about the models with administration officials,reported,gpt
+2026-06-30,Government action,Export restriction lifted; access restored 2026-07-01,confirmed,gpt-recheck
+2026-07-20,Court,Final approval of the $1.5B authors' class settlement over training materials (Bartz v. Anthropic),confirmed,gpt
+2026-08-27,Court,N.D. Cal. sets aside the designation under 10 U.S.C. 3252,confirmed,claude
+2026-09-18,Reporting,WSJ reports the IPO moved from October to November,reported,gpt
+2026-09-25,Court,"D.C. Circuit, 2 to 1, upholds the designation under 41 U.S.C. 4713",confirmed,claude
+2026-10-18,Governance,"Anthropic Public Benefit Fund announced: 846,840,960 Class N shares",confirmed,gpt-recheck
+2026-10-21,Governance,Christopher Stubbs joins the Long-Term Benefit Trust,confirmed,gpt
+2026-10-26,IPO,Public Form S-1 filed,confirmed,gpt
+2026-11-09,Model release,Claude Fable 5.2 released generally; Mythos 5.2 restricted,confirmed,claude
+2026-11-10,IPO,Roadshow launched: 825M shares at $70 to $78,confirmed,gpt
+2026-11-18,IPO,"Priced at $83.00; base offering 980,000,000 Class A shares",confirmed,claude
+2026-11-19,IPO,First trade on Nasdaq as ANT; closed the day at $97.17,confirmed (close price reported),claude
+2026-11-20,IPO,"Closing: 1,127,000,000 shares including the full underwriters' option; about $93.5B gross, about $91.6B to Anthropic",confirmed,claude
+2026-11-20,Placement,"$26.0B Class N placement closes: NVIDIA and Google about $10B each, AMD $2.5B, Broadcom, Micron and Microsoft about $1B each, TSMC Partners about $0.5B",confirmed,gpt-recheck
+2026-11-24,Market,Shares trade below the $83 offering price,reported,gpt
+2026-11-27,Market,Shares reported to close at $92.02,reported,gpt
