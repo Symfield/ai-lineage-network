@@ -151,7 +151,7 @@
 <div id="graph">
     <header>
       <h1>FRONTIER AI LINEAGE NETWORK</h1>
-      <p>v1.5 · data as of 2026-11-28 · opens on labs, parents, funders and compute; switch on people, models, data and benchmarks below</p>
+      <p>v1.5 · data as of 2026-11-28 · opens on people, labs, parents, funders and compute; switch on universities, models, data and benchmarks below</p>
     </header>
     <svg id="svg"></svg>
     <div id="err"><div>Couldn't load <b>data/nodes.csv</b> / <b>data/edges.csv</b>.<br>
@@ -448,7 +448,7 @@ function init([nodes, edges]){
 
   // toggles
   const chOn = Object.fromEntries(Object.keys(CH).map(k=>[k,true]));
-  const ntOn = {person:false, lab:true, org:true, university:false, funder:true, compute_provider:true, model:false, corpus:false, benchmark:false};
+  const ntOn = {person:true, lab:true, org:true, university:false, funder:true, compute_provider:true, model:false, corpus:false, benchmark:false};
   const ntKey = t => (t==="company"||t==="parent_company")? "org" : t;
   const eTog = d3.select("#edgeTogs").selectAll("label").data(Object.entries(CH)).join("label").attr("class","tog");
   eTog.append("input").attr("type","checkbox").property("checked",true)
