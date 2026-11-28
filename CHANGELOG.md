@@ -136,3 +136,11 @@ Everything else GPT proposed is held in the staging ledger, not in the dataset.
 - Section 8 of the IPO research report (tests of an earlier research packet) is not published.
 - The interpretive commentary ("Architecture of Authority") is not in the dataset or the page.
 
+## v1.5.1 (2026-11-28): staff moves, October and November 2026
+- 7 new nodes (G_N103-G_N109): Core Automation (lab) and six people: Thariq Shihipar, Cat Wu, Trapit Bansal, Ethan Weber, Ekin Akyürek, Addy Osmani.
+- 16 new edges (G_E221-G_E236): 12 EMPLOYED_AT and 4 TEAM_MIGRATION (Anthropic to OpenAI, 2 people; OpenAI to Anthropic, 1; Meta Superintelligence Labs to Core Automation, 1; Alphabet to Anthropic, 1).
+- 7 new sources (S104-S110). Weber is read from his own site. Akyürek and Osmani are read from their own X profile and post as returned in search. Shihipar, Wu and Bansal are the person's own X post as quoted by several outlets; the posts themselves were not opened.
+- Trapit Bansal has no destination; his Meta edge is closed and nothing is drawn after it.
+- Not added: 16 moves that are flagged by a tracking account only (Morris, Blomfield, Rae, Li, Rosu, Okhonko, McCoy, Cerón Uribe, Korevec, Buchatskaya, Henderson, Beutel, Goh, Biewald, Binder, Okwodu). They wait for the person's own confirmation.
+- Page: Check columns and the check legend removed from the tables. The checked_by column remains in the CSV files.
+- Totals: 109 nodes / 236 edges / 109 sources / 39 uncertainty rows / 27 events.

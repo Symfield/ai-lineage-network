@@ -219,3 +219,19 @@ G_E217,G_N020,G_N009,CHIP_PROVIDER_TO,PRIMITIVE,2026-03-10,,exact,directed,unwei
 G_E218,G_N046,G_N021,EMPLOYED_AT,PRIMITIVE,2026-08,,month,directed,unweighted,,true,"Vice president of research at Google, working on Gemini RL and post-training (Google statement to WSJ, quoted by TechCrunch)",confirmed,,,[S086],,v1.5,claude
 G_E219,G_N027,G_N102,COFOUNDED,PRIMITIVE,,,approximate,directed,unweighted,,true,Listed on the AMI Labs founding-team page. Founding and Meta departure dates not found,strongly supported,,,[S097],,v1.5,gpt-recheck
 G_E220,G_N032,G_N004,EMPLOYED_AT,PRIMITIVE,2026-06,,month,directed,unweighted,,true,Announced 2026-06-18 that he would join OpenAI. Start date and title not verified; Google end date not found,reported,,,[S019],,v1.5,gpt-recheck
+G_E221,G_N104,G_N005,EMPLOYED_AT,PRIMITIVE,2025,2026-10,month,directed,unweighted,,true,"Claude Code team, more than a year; announced his exit 2026-10-24",confirmed,,,[S104],,v1.5.1,claude
+G_E222,G_N104,G_N004,EMPLOYED_AT,PRIMITIVE,2026-11,,month,directed,unweighted,,true,Announced 2026-11-25 that he had joined OpenAI; role not stated,confirmed,,,[S104],,v1.5.1,claude
+G_E223,G_N105,G_N005,EMPLOYED_AT,PRIMITIVE,2024-08,2026-10,month,directed,unweighted,,true,Head of product for Claude Code and Cowork; left at the end of October 2026 (exit date reported as 2026-10-30 and 2026-11-03),confirmed,,,[S105],,v1.5.1,claude
+G_E224,G_N105,G_N004,EMPLOYED_AT,PRIMITIVE,2026-11,,month,directed,unweighted,,true,Announced 2026-11-05: leads product management for Core Products,confirmed,,,[S105],,v1.5.1,claude
+G_E225,G_N106,G_N004,EMPLOYED_AT,PRIMITIVE,2022,2025-06,year,directed,unweighted,,true,"Reasoning research (o1, o3); left June 2025",confirmed,,,[S106],,v1.5.1,claude
+G_E226,G_N106,G_N066,EMPLOYED_AT,PRIMITIVE,2025-06,2026-11,month,directed,unweighted,,true,About 16 months; wrote 2026-11-23 that he left Meta the week before. No destination named,confirmed,,,[S106],,v1.5.1,claude
+G_E227,G_N107,G_N066,EMPLOYED_AT,PRIMITIVE,,2026-11,approximate,directed,unweighted,,true,"AI research scientist, multimodal generation; end date approximate (site updated by 2026-11-21 to 28)",confirmed,,,[S107],,v1.5.1,claude
+G_E228,G_N107,G_N103,EMPLOYED_AT,PRIMITIVE,2026-11,,approximate,directed,unweighted,,true,"Member of Technical Staff, multimodal research (own site)",confirmed,,,[S107],,v1.5.1,claude
+G_E229,G_N108,G_N004,EMPLOYED_AT,PRIMITIVE,2025-04,2026-11,approximate,directed,unweighted,,true,Research scientist; joined April 2025. End date approximate,confirmed,,,[S108],,v1.5.1,claude
+G_E230,G_N108,G_N005,EMPLOYED_AT,PRIMITIVE,2026-11,,approximate,directed,unweighted,,true,"X bio names Anthropic, previously OpenAI. Start date not stated; first flagged 2026-11-18",confirmed,,,[S108],,v1.5.1,claude
+G_E231,G_N109,G_N021,EMPLOYED_AT,PRIMITIVE,2012,2026,year,directed,unweighted,,true,"Google for 14 years: Chrome developer experience, then Google Cloud AI",confirmed,,,[S109],,v1.5.1; mapped to the Alphabet node,claude
+G_E232,G_N109,G_N005,EMPLOYED_AT,PRIMITIVE,2026-09,,month,directed,unweighted,,true,Announced 2026-09-08 that he joined Anthropic to work on Claude Code,confirmed,,,[S109],,v1.5.1,claude
+G_E233,G_N005,G_N004,TEAM_MIGRATION,PRIMITIVE,2026-11,,month,directed,person_count,2,false,"Cat Wu and Thariq Shihipar, both from Claude Code, to OpenAI (announced 2026-11-05 and 2026-11-25). Anthony Morris is reported only and is not counted",confirmed,,,[S104][S105],,v1.5.1,claude
+G_E234,G_N004,G_N005,TEAM_MIGRATION,PRIMITIVE,2026-11,,approximate,directed,person_count,1,false,Ekin Akyürek to Anthropic,confirmed,,,[S108],,v1.5.1,claude
+G_E235,G_N066,G_N103,TEAM_MIGRATION,PRIMITIVE,2026-11,,approximate,directed,person_count,1,false,Ethan Weber to Core Automation,confirmed,,,[S107],,v1.5.1,claude
+G_E236,G_N021,G_N005,TEAM_MIGRATION,PRIMITIVE,2026-09,,month,directed,person_count,1,false,Addy Osmani to Anthropic (Claude Code),confirmed,,,[S109],,v1.5.1,claude
